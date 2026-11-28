@@ -12,7 +12,7 @@ Flujo en Google Colab para integrar datos transaccionales (CSV) y de fidelidad (
 
 ## Estructura del repositorio
 
-- `notebook.ipynb` (o tu archivo de Colab): pipeline completo paso a paso.
+- `TRABAJO_FINAL_hERRAMIENTAS_DE_LA_IA.ipynb` : pipeline completo paso a paso.
 - `data/pedidos_inicial.csv` y `data/metricas_clientes.sql`: fuentes de entrada (y `dataset_final.csv` al ejecutar).
 - **Wiki del repositorio:** informe detallado con marco teórico, descripción del dataset, pasos, visualizaciones, conclusiones y bibliografía.
 - **Presentación (`TF herramientas IA.pptx`):** diapositivas con el flujo y los resultados del modelo.
